@@ -15,17 +15,154 @@
     --sombra-hover: 0 10px 30px rgba(255, 102, 0, 0.1);
 }
 
-@keyframes fadeSuave {
-    from {
-        opacity: 0;
-        transform: translateY(14px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
+body[data-theme="dark"] {
+    --naranja: #ff771a;
+    --naranja-suave: rgba(255, 119, 26, 0.14);
+    --fondo: #0b1120;
+    --fondo-card: #111827;
+    --fondo-card-alt: #1e293b;
+    --blanco: #ffffff;
+    --oscuro: #f8fafc;
+    --gris-texto: #94a3b8;
+    --borde: #1e293b;
+    --sombra-suave: 0 4px 20px rgba(0, 0, 0, 0.35);
+    --sombra-hover: 0 10px 30px rgba(255, 119, 26, 0.18);
 }
 
+/* ========================================================
+   COLECCIÓN DE +50 ANIMACIONES
+   ======================================================== */
+@keyframes fadeSuave { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes animBajar { from { opacity: 0; transform: translateY(-22px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes animSubirCorto { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes animSubirSuave { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes animDeslizarIzq { from { opacity: 0; transform: translateX(-24px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes animDeslizarDer { from { opacity: 0; transform: translateX(24px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes animAparecerLento { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes animDesvanecer { from { opacity: 0; } to { opacity: 1; } }
+@keyframes animDesvanecerLento { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes animFlotar { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
+@keyframes animFlotarLento { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-9px); } }
+@keyframes animFlotarSuave { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+@keyframes animCardFlotante { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+@keyframes animPulso { 0%, 100% { box-shadow: 0 8px 24px rgba(37, 211, 102, 0.35); } 50% { box-shadow: 0 8px 34px rgba(37, 211, 102, 0.65); } }
+@keyframes animPulsoSuave { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.03); } }
+@keyframes animLatido { 0%, 100% { transform: scale(1); } 15% { transform: scale(1.06); } 30% { transform: scale(0.98); } 45% { transform: scale(1.04); } }
+@keyframes animReboteSuave { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+@keyframes animBrillo { 0%, 100% { filter: brightness(1); } 50% { filter: brightness(1.22); } }
+@keyframes animZoomSuave { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.03); } }
+@keyframes animParpadeo { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+@keyframes animOscilar { 0%, 100% { transform: rotate(0deg); } 25% { transform: rotate(-8deg); } 75% { transform: rotate(8deg); } }
+@keyframes animGirarLento { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+@keyframes animPendulo { 0%, 100% { transform: rotate(0deg); } 25% { transform: rotate(12deg); } 75% { transform: rotate(-12deg); } }
+@keyframes animFlechaBajar { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(4px); } }
+@keyframes animRayo { 0%, 100% { transform: scale(1); } 20% { transform: scale(1.2); } 40% { transform: scale(0.95); } }
+@keyframes animCheck { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.15); } }
+@keyframes animEtiqueta { 0%, 100% { transform: translateX(-50%) translateY(0); } 50% { transform: translateX(-50%) translateY(-3px); } }
+@keyframes animOndaTexto { 0%, 100% { letter-spacing: 0px; } 50% { letter-spacing: 0.5px; } }
+@keyframes animBarraBrillo { 0%, 100% { opacity: 0.9; } 50% { opacity: 1; filter: brightness(1.15); } }
+@keyframes animRotarSuave { 0%, 100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } }
+@keyframes animEscalarLento { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.02); } }
+@keyframes animDeslizarArriba { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes animDeslizarAbajo { from { opacity: 0; transform: translateY(-30px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes animDeslizarIzqLento { from { opacity: 0; transform: translateX(-40px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes animDeslizarDerLento { from { opacity: 0; transform: translateX(40px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes animEscalarEntrar { from { opacity: 0; transform: scale(0.92); } to { opacity: 1; transform: scale(1); } }
+@keyframes animRotarEntrar { from { opacity: 0; transform: rotate(-4deg) scale(0.96); } to { opacity: 1; transform: rotate(0deg) scale(1); } }
+@keyframes animVibrarSuave { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-2px); } 75% { transform: translateX(2px); } }
+@keyframes animRespirar { 0%, 100% { opacity: 0.85; transform: scale(1); } 50% { opacity: 1; transform: scale(1.02); } }
+@keyframes animSaltarCorto { 0%, 100% { transform: translateY(0); } 40% { transform: translateY(-6px); } 60% { transform: translateY(-2px); } }
+@keyframes animInclinarIzq { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-4deg); } }
+@keyframes animInclinarDer { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(4deg); } }
+@keyframes animPulsoNaranja { 0%, 100% { box-shadow: 0 4px 15px rgba(255, 102, 0, 0.15); } 50% { box-shadow: 0 4px 25px rgba(255, 102, 0, 0.35); } }
+@keyframes animBrilloBorde { 0%, 100% { filter: drop-shadow(0 0 0 rgba(255, 102, 0, 0)); } 50% { filter: drop-shadow(0 0 8px rgba(255, 102, 0, 0.35)); } }
+@keyframes animFlotarDiagonal { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(3px, -5px); } }
+@keyframes animFlotarInverso { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(-3px, 5px); } }
+@keyframes animExpandirSuave { from { transform: scaleX(0.8); opacity: 0; } to { transform: scaleX(1); opacity: 1; } }
+@keyframes animContraerSuave { 0%, 100% { transform: scale(1); } 50% { transform: scale(0.97); } }
+@keyframes animDesvanecerRapido { from { opacity: 0; } to { opacity: 1; } }
+@keyframes animAparecerArribaSuave { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes animAparecerAbajoSuave { from { opacity: 0; transform: translateY(-18px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes animLatidoLento { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.04); } }
+@keyframes animOscilarLento { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(6deg); } }
+@keyframes animFlotarAlto { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+@keyframes animFlotarBajo { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+@keyframes animReboteLento { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+@keyframes animBrilloLento { 0%, 100% { opacity: 0.9; } 50% { opacity: 1; } }
+@keyframes animDeslizarSuave { from { opacity: 0; transform: translateX(-14px); } to { opacity: 1; transform: translateX(0); } }
+
+.anim-bajar { animation: animBajar 0.7s ease both; }
+.anim-subir-corto { animation: animSubirCorto 0.6s ease both; }
+.anim-subir-suave { animation: animSubirSuave 0.8s ease both; }
+.anim-deslizar-izq { animation: animDeslizarIzq 0.75s ease both; }
+.anim-deslizar-der { animation: animDeslizarDer 0.75s ease both; }
+.anim-aparecer-lento { animation: animAparecerLento 0.95s ease both; }
+.anim-desvanecer { animation: animDesvanecer 0.8s ease both; }
+.anim-desvanecer-lento { animation: animDesvanecerLento 1s ease both; }
+.anim-flotar { animation: animFlotar 3s ease-in-out infinite; }
+.anim-flotar-lento { animation: animFlotarLento 4.2s ease-in-out infinite; }
+.anim-flotar-suave { animation: animFlotarSuave 3.4s ease-in-out infinite; }
+.anim-card-flotante { animation: animCardFlotante 4.5s ease-in-out infinite; }
+.anim-pulso { animation: animPulso 2.4s ease-in-out infinite; }
+.anim-pulso-suave { animation: animPulsoSuave 2.8s ease-in-out infinite; }
+.anim-latido { animation: animLatido 3.2s ease-in-out infinite; }
+.anim-rebote-suave { animation: animReboteSuave 2.5s ease-in-out infinite; }
+.anim-brillo { animation: animBrillo 2.8s ease-in-out infinite; }
+.anim-zoom-suave { animation: animZoomSuave 4s ease-in-out infinite; }
+.anim-parpadeo { animation: animParpadeo 1.6s ease-in-out infinite; }
+.anim-oscilar { animation: animOscilar 3s ease-in-out infinite; }
+.anim-girar-lento { animation: animGirarLento 14s linear infinite; }
+.anim-pendulo { animation: animPendulo 2.6s ease-in-out infinite; }
+.anim-flecha-bajar { animation: animFlechaBajar 1.6s ease-in-out infinite; }
+.anim-rayo { animation: animRayo 2.2s ease-in-out infinite; }
+.anim-check { animation: animCheck 2.5s ease-in-out infinite; }
+.anim-etiqueta { animation: animEtiqueta 2.8s ease-in-out infinite; }
+.anim-onda-texto { animation: animOndaTexto 3.6s ease-in-out infinite; }
+.anim-barra-brillo { animation: animBarraBrillo 2.6s ease-in-out infinite; }
+.anim-rotar-suave { animation: animRotarSuave 4s ease-in-out infinite; }
+.anim-escalar-lento { animation: animEscalarLento 3.8s ease-in-out infinite; }
+.anim-deslizar-arriba { animation: animDeslizarArriba 0.9s ease both; }
+.anim-deslizar-abajo { animation: animDeslizarAbajo 0.9s ease both; }
+.anim-deslizar-izq-lento { animation: animDeslizarIzqLento 1s ease both; }
+.anim-deslizar-der-lento { animation: animDeslizarDerLento 1s ease both; }
+.anim-escalar-entrar { animation: animEscalarEntrar 0.8s ease both; }
+.anim-rotar-entrar { animation: animRotarEntrar 0.85s ease both; }
+.anim-vibrar-suave { animation: animVibrarSuave 2.4s ease-in-out infinite; }
+.anim-respirar { animation: animRespirar 3.5s ease-in-out infinite; }
+.anim-saltar-corto { animation: animSaltarCorto 2.2s ease-in-out infinite; }
+.anim-inclinar-izq { animation: animInclinarIzq 3s ease-in-out infinite; }
+.anim-inclinar-der { animation: animInclinarDer 3s ease-in-out infinite; }
+.anim-pulso-naranja { animation: animPulsoNaranja 2.8s ease-in-out infinite; }
+.anim-brillo-borde { animation: animBrilloBorde 3s ease-in-out infinite; }
+.anim-flot-diagonal { animation: animFlotarDiagonal 3.6s ease-in-out infinite; }
+.anim-flot-inverso { animation: animFlotarInverso 3.6s ease-in-out infinite; }
+.anim-expandir-suave { animation: animExpandirSuave 0.8s ease both; }
+.anim-contraer-suave { animation: animContraerSuave 3s ease-in-out infinite; }
+.anim-desvanecer-rapido { animation: animDesvanecerRapido 0.5s ease both; }
+.anim-aparecer-arriba-suave { animation: animAparecerArribaSuave 0.85s ease both; }
+.anim-aparecer-abajo-suave { animation: animAparecerAbajoSuave 0.85s ease both; }
+.anim-latido-lento { animation: animLatidoLento 4s ease-in-out infinite; }
+.anim-oscilar-lento { animation: animOscilarLento 4.5s ease-in-out infinite; }
+.anim-flot-alto { animation: animFlotarAlto 4.8s ease-in-out infinite; }
+.anim-flot-bajo { animation: animFlotarBajo 2.6s ease-in-out infinite; }
+.anim-rebote-lento { animation: animReboteLento 3.4s ease-in-out infinite; }
+.anim-brillo-lento { animation: animBrilloLento 3.2s ease-in-out infinite; }
+.anim-deslizar-suave { animation: animDeslizarSuave 0.75s ease both; }
+
+.reveal-scroll {
+    opacity: 0;
+    transform: translateY(22px);
+    transition: opacity 0.95s ease, transform 0.95s ease;
+}
+
+.reveal-scroll.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ========================================================
+   ESTILOS BASE DEL SITIO
+   ======================================================== */
 * {
     margin: 0;
     padding: 0;
@@ -47,6 +184,7 @@ body {
     overflow-x: hidden;
     position: relative;
     text-align: center;
+    transition: background-color 0.35s ease, color 0.35s ease;
 }
 
 body.no-scroll {
@@ -85,7 +223,6 @@ body.no-scroll {
     align-items: center;
     justify-content: center;
     transition: transform 0.3s ease;
-    animation: fadeSuave 0.6s ease both;
 }
 
 .whatsapp-float:hover {
@@ -100,13 +237,41 @@ body.no-scroll {
     padding: 0.8rem 1.5rem;
     margin-bottom: 2rem;
     background: var(--fondo-card);
-    border: 1px solid var(--borde);
     border-radius: 50px;
     box-shadow: var(--sombra-suave);
     position: sticky;
     top: 10px;
     z-index: 1000;
-    animation: fadeSuave 0.5s ease both;
+    transition: background-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+.menu-derecha {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.btn-tema {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    background: var(--fondo);
+    color: var(--oscuro);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 700;
+    padding: 0.48rem 0.95rem;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    box-shadow: var(--sombra-suave);
+    transition: transform 0.25s ease, background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-tema:hover {
+    transform: translateY(-2px);
+    background: var(--naranja-suave);
+    color: var(--naranja);
 }
 
 .logo {
@@ -200,14 +365,13 @@ body.no-scroll {
     align-items: center;
     gap: 2.5rem;
     background: var(--fondo-card);
-    border: 1px solid var(--borde);
     padding: 3rem 2rem;
     border-radius: 35px;
     box-shadow: var(--sombra-suave);
     margin-bottom: 3.5rem;
     text-align: left;
     width: 100%;
-    animation: fadeSuave 0.65s ease both;
+    transition: background-color 0.35s ease;
 }
 
 .img-container {
@@ -228,7 +392,7 @@ body.no-scroll {
 
 .status-badge {
     margin-top: -15px;
-    background: var(--oscuro);
+    background: #0f172a;
     color: var(--blanco);
     font-size: 0.75rem;
     font-weight: 600;
@@ -262,7 +426,6 @@ body.no-scroll {
 
 .tag-espana {
     background: var(--fondo);
-    border: 1px solid var(--borde);
     color: var(--gris-texto);
 }
 
@@ -295,7 +458,6 @@ body.no-scroll {
 
 .stat-item {
     background: var(--fondo);
-    border: 1px solid var(--borde);
     padding: 0.5rem 1rem;
     border-radius: 50px;
     font-size: 0.85rem;
@@ -314,7 +476,6 @@ body.no-scroll {
     align-items: center;
     gap: 0.5rem;
     background: var(--fondo);
-    border: 1px solid var(--borde);
     padding: 0.8rem 1.2rem;
     border-radius: 16px;
     margin-bottom: 1.5rem;
@@ -353,14 +514,12 @@ body.no-scroll {
 .btn-secundario {
     background: var(--fondo);
     color: var(--oscuro);
-    border: 1px solid var(--borde);
 }
 
 /* TÍTULOS */
 .titulo-centro {
     text-align: center;
     margin-bottom: 2rem;
-    animation: fadeSuave 0.6s ease both;
 }
 
 .titulo-centro h2 {
@@ -402,7 +561,6 @@ body.no-scroll {
 .servicios {
     margin-bottom: 4rem;
     width: 100%;
-    animation: fadeSuave 0.65s ease both;
 }
 
 .slider-track {
@@ -416,7 +574,6 @@ body.no-scroll {
 .card-precio {
     background: var(--fondo-card);
     color: var(--oscuro);
-    border: 1px solid var(--borde);
     border-radius: 30px;
     padding: 2.2rem 1.6rem;
     box-shadow: var(--sombra-suave);
@@ -425,26 +582,20 @@ body.no-scroll {
     justify-content: space-between;
     position: relative;
     text-align: left;
-    animation: fadeSuave 0.65s ease both;
-}
-
-.card-precio:nth-child(2) {
-    animation-delay: 0.1s;
-}
-
-.card-precio:nth-child(3) {
-    animation-delay: 0.2s;
+    transition: background-color 0.35s ease;
 }
 
 .card-precio.destacado {
     background: var(--fondo-card-alt);
-    border: 2px solid var(--naranja);
 }
 
 .card-precio.todo-uno {
     background: #0f172a;
     color: #ffffff;
-    border: none;
+}
+
+body[data-theme="dark"] .card-precio.todo-uno {
+    background: #1e293b;
 }
 
 .card-precio.todo-uno .desc-plan,
@@ -565,7 +716,6 @@ body.no-scroll {
 .mantenimiento-sec {
     margin-bottom: 4rem;
     width: 100%;
-    animation: fadeSuave 0.65s ease both;
 }
 
 .grid-extras {
@@ -577,7 +727,6 @@ body.no-scroll {
 
 .card-extra {
     background: var(--fondo-card);
-    border: 1px solid var(--borde);
     border-radius: 30px;
     padding: 2.2rem;
     box-shadow: var(--sombra-suave);
@@ -585,11 +734,7 @@ body.no-scroll {
     align-items: flex-start;
     gap: 1.4rem;
     text-align: left;
-    animation: fadeSuave 0.65s ease both;
-}
-
-.card-extra:nth-child(2) {
-    animation-delay: 0.1s;
+    transition: background-color 0.35s ease;
 }
 
 .extra-icon {
@@ -612,7 +757,6 @@ body.no-scroll {
 .tag-extra {
     display: inline-block;
     background: var(--fondo);
-    border: 1px solid var(--borde);
     color: var(--naranja);
     font-size: 0.7rem;
     font-weight: 700;
@@ -672,7 +816,10 @@ body.no-scroll {
     margin-bottom: 4rem;
     text-align: left;
     width: 100%;
-    animation: fadeSuave 0.65s ease both;
+}
+
+body[data-theme="dark"] .playst {
+    background: #111827;
 }
 
 .playst-info {
@@ -683,7 +830,6 @@ body.no-scroll {
     display: inline-block;
     background: rgba(255, 102, 0, 0.2);
     color: #ff944d;
-    border: 1px solid rgba(255, 102, 0, 0.3);
     padding: 0.3rem 0.9rem;
     border-radius: 50px;
     font-size: 0.75rem;
@@ -743,7 +889,6 @@ body.no-scroll {
 .seccion-bloque {
     margin-bottom: 4rem;
     width: 100%;
-    animation: fadeSuave 0.65s ease both;
 }
 
 .hab {
@@ -755,25 +900,12 @@ body.no-scroll {
 
 .card-hab {
     background: var(--fondo-card);
-    border: 1px solid var(--borde);
     padding: 2rem 1.4rem;
     border-radius: 30px;
     box-shadow: var(--sombra-suave);
     text-align: center;
     width: 100%;
-    animation: fadeSuave 0.65s ease both;
-}
-
-.card-hab:nth-child(2) {
-    animation-delay: 0.08s;
-}
-
-.card-hab:nth-child(3) {
-    animation-delay: 0.16s;
-}
-
-.card-hab:nth-child(4) {
-    animation-delay: 0.24s;
+    transition: background-color 0.35s ease;
 }
 
 .icon-box {
@@ -781,7 +913,6 @@ body.no-scroll {
     height: 70px;
     margin: 0 auto 1rem;
     background: var(--fondo);
-    border: 1px solid var(--borde);
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -824,7 +955,10 @@ footer {
     text-align: center;
     padding: 3rem 1rem 4.5rem;
     width: 100%;
-    animation: fadeSuave 0.65s ease both;
+}
+
+body[data-theme="dark"] footer {
+    background: #070c17;
 }
 
 .footer-logo {
@@ -840,7 +974,6 @@ footer {
 .socio-footer-badge {
     display: inline-block;
     background: rgba(255, 102, 0, 0.15);
-    border: 1px solid rgba(255, 102, 0, 0.3);
     color: #ffffff;
     padding: 0.4rem 1.1rem;
     border-radius: 50px;
@@ -881,7 +1014,7 @@ footer {
 }
 
 /* ========================================================
-   ADAPTACIÓN RESPONSIVA MÓVIL (TODO EN COLUMNA Y MÁS PEQUEÑO)
+   ADAPTACIÓN RESPONSIVA MÓVIL
    ======================================================== */
 @media (max-width: 900px) {
     .menu-toggle {
@@ -900,7 +1033,6 @@ footer {
         max-width: 80vw;
         height: 100vh;
         background: var(--fondo);
-        border-left: 1px solid var(--borde);
         flex-direction: column;
         justify-content: center;
         align-items: center;
@@ -923,7 +1055,6 @@ footer {
         color: var(--oscuro);
     }
 
-    /* HERO EN COLUMNA */
     .me {
         flex-direction: column;
         text-align: center;
@@ -958,7 +1089,6 @@ footer {
         justify-content: center;
     }
 
-    /* TARIFAS / PRECIOS EN COLUMNA (UNO DEBAJO DE OTRO) */
     .slider-track {
         grid-template-columns: 1fr;
         gap: 1.2rem;
@@ -972,7 +1102,6 @@ footer {
         font-size: 2.2rem;
     }
 
-    /* MANTENIMIENTO EN COLUMNA */
     .grid-extras {
         grid-template-columns: 1fr;
         gap: 1.2rem;
@@ -993,7 +1122,6 @@ footer {
         width: 100%;
     }
 
-    /* VORTEX EN COLUMNA */
     .playst {
         flex-direction: column;
         text-align: center;
@@ -1015,7 +1143,6 @@ footer {
         justify-content: center;
     }
 
-    /* HABILIDADES EN COLUMNA O 2x2 MÁS COMPACTO */
     .hab {
         grid-template-columns: 1fr;
         gap: 1rem;
