@@ -28,7 +28,7 @@
                 <div class="menu-derecha">
                     <button type="button" class="btn-tema anim-rebote-suave" id="themeToggle" aria-label="Cambiar entre modo blanco y modo oscuro">
                         <i class="fas fa-moon" id="themeIcon"></i>
-                        <span id="themeText">Modo Oscuro</span>
+                        <span id="themeText"></span>
                     </button>
 
                     <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
@@ -283,7 +283,7 @@
                         themeIcon.classList.add('fa-sun');
                     }
                     if (themeText) {
-                        themeText.textContent = 'Modo Blanco';
+                        themeText.textContent = '';
                     }
                 } else {
                     document.body.setAttribute('data-theme', 'light');
@@ -292,7 +292,7 @@
                         themeIcon.classList.add('fa-moon');
                     }
                     if (themeText) {
-                        themeText.textContent = 'Modo Oscuro';
+                        themeText.textContent = '';
                     }
                 }
             }
